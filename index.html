@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUBJECT A-34 // TORRA.TAHA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.ico">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/terminal.css">
+  <link rel="stylesheet" href="css/effects.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div id="crt-overlay"></div>
+
+  <div id="boot-screen">
+    <div id="boot-text"></div>
+  </div>
+
+  <div id="terminal-wrapper">
+    <div id="terminal-header">
+      <span id="subject-id">SUBJECT A-34</span>
+      <span id="header-controls">[ — □ ✕ ]</span>
+    </div>
+
+    <div id="profile-panel">
+      <div id="profile-image-box">
+        <img id="profile-img" src="assets/profile.png" alt="SUBJECT">
+        <div id="profile-tint" aria-hidden="true"></div>
+      </div>
+      <div id="circuit-panel">
+        <canvas id="circuit-canvas"></canvas>
+      </div>
+    </div>
+
+    <div id="data-panel">
+      <div id="fingerprint-box"></div>
+      <div id="data-fields"></div>
+    </div>
+
+    <div id="terminal-body">
+      <div id="terminal-output"></div>
+      <div id="terminal-input-line">
+        <span id="prompt">SYSTEM:~$&nbsp;</span>
+        <span id="terminal-input" contenteditable="true" spellcheck="false"></span>
+        <span id="cursor">█</span>
+      </div>
+    </div>
+
+    <div id="waveform-panel">
+      <canvas id="waveform-canvas"></canvas>
+      <div id="binary-ticker"></div>
+    </div>
+  </div>
+
+  <script src="js/typewriter.js"></script>
+  <script src="js/glitch.js"></script>
+  <script src="js/waveform.js"></script>
+  <script src="js/commands.js"></script>
+  <script src="js/terminal.js"></script>
+  <script src="js/boot.js"></script>
+</body>
+</html>
